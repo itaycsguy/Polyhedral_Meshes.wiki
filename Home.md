@@ -11,7 +11,7 @@ The paper mathematically proves how to generate Max-Linear-Subspace which contai
 
 Up to this exploration, the problem solved by many approximation methods. This paper shows how to solve it exactly.
 
-## Simple Results
-image
+## Simple Result
+![Simple Polyhendral Mesh](https://github.com/itaycsguy/Polyhedral_Meshes/blob/master/Doc/simple_3D_cube.png)
 
-Each deformation of the final Mesh is a feasible solution of the problem.
+__Doc directory contain a video which shows deformations with feasible solutions on the Final-Mesh.__
