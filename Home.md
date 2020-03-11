@@ -7,7 +7,7 @@ This project is an implementation of the cutting edge algorithm has been explore
 
 **Given a Polyhedral-Mesh, deform its vertices by reserving the Mesh-Planarity property or in simple words, it is still a Polyhedral-Mesh at the output.**
 
-The paper mathematically proves how to generate Max-Linear-Subspace which contains all Polyhedral-Meshes can be generated given some Mesh-Topology.
+The paper mathematically proves how to generate Max-Linear-Subspace which contains all Polyhedral-Meshes that can be generated given some Mesh-Topology.
 
 Up to this exploration, the problem solved by many approximation methods. This paper shows how to solve it exactly.
 
